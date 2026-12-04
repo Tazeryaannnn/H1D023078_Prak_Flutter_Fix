@@ -86,31 +86,5 @@ pertemuan_4/
 ## Screenshot Hasil
 
 ### Pengujian REST API dengan Postman
-1. **POST `/registrasi`**
-   ![Postman Registrasi](screenshots/01_postman_registrasi.png)
-2. **POST `/login`**
-   ![Postman Login](screenshots/02_postman_login.png)
-3. **POST `/produk` (Create Produk)**
-   ![Postman Create Produk](screenshots/03_postman_create_produk.png)
-4. **GET `/produk` (List Produk)**
-   ![Postman List Produk](screenshots/04_postman_list_produk.png)
-5. **GET `/produk/{id}` (Show Produk)**
-   ![Postman Show Produk](screenshots/05_postman_show_produk.png)
-6. **PUT `/produk/{id}` (Update Produk)**
-   ![Postman Update Produk](screenshots/06_postman_update_produk.png)
-7. **DELETE `/produk/{id}` (Delete Produk)**
-   ![Postman Delete Produk](screenshots/07_postman_delete_produk.png)
 
-### Tampilan Antarmuka Flutter (`tokokita`)
-8. **Halaman Registrasi**
-   ![UI Registrasi](screenshots/08_ui_registrasi.png)
-9. **Halaman Login**
-   ![UI Login](screenshots/09_ui_login.png)
-10. **Halaman List Produk**
-    ![UI List Produk](screenshots/10_ui_list_produk.png)
-11. **Halaman Tambah Produk**
-    ![UI Tambah Produk](screenshots/11_ui_tambah_produk.png)
-12. **Halaman Detail Produk**
-    ![UI Detail Produk](screenshots/12_ui_detail_produk.png)
-13. **Halaman Ubah Produk**
-    ![UI Ubah Produk](screenshots/13_ui_ubah_produk.png)
+
