@@ -76,19 +76,11 @@ pertemuan_5/
 
 ## Screenshot Hasil
 
-### 1. Uji Koneksi Base URL API di Emulator
-![Cek Koneksi API](screenshots/01_cek_koneksi_api.png)
 
-### 2. Registrasi Berhasil (`SuccessDialog`)
-![Registrasi Sukses](screenshots/02_registrasi_sukses.png)
-
-### 3. Login Gagal (`WarningDialog`)
-![Login Gagal](screenshots/03_login_gagal.png)
-
-### 4. Halaman List Produk Setelah Login Berhasil
+###  Halaman List Produk Setelah Login Berhasil
 ![List Produk Login](screenshots/04_list_produk_login.png)
 
-### 5. Halaman List Produk dari REST API (`FutureBuilder`)
+###  Halaman List Produk dari REST API (`FutureBuilder`)
 ![List Produk dari API](screenshots/05_list_produk_api.png)
 
 ## Cara Menjalankan
